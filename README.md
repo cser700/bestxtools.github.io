@@ -135,6 +135,10 @@
 
   - Featured tools: [Markdown 一纸简历](https://cv.devtool.tech/app), [Markdown 编辑器](https://markdown.devtool.tech/app), [微图床 - 个人专属 Github 图床](https://devtool.tech/gallery)
 
+- [exceltomd.com](https://exceltomd.com/) - 免费的浏览器本地表格与 Markdown 转换工具，无需注册，文件不上传 (🇬🇧)
+
+  - Featured tools: [Excel 转 Markdown](https://exceltomd.com/excel-to-markdown), [CSV 转 Markdown](https://exceltomd.com/csv-to-markdown), [Markdown 表格生成器](https://exceltomd.com/markdown-table-generator)
+
 - [dute.org](https://www.dute.org/) - 专注于体验的免费在线工具 - 独特工具箱 - dute.org
 
   - Featured tools: [九宫切图工具](https://www.dute.org/image-clip), [Paypal 手续费计算器](https://www.dute.org/paypal-service-charge), [抖音风格文字生成器](https://www.dute.org/douyin-style-text)
